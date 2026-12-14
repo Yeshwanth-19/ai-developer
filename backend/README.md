@@ -19,3 +19,7 @@ Run the API with `npm run dev`. The GitHub endpoints are:
 The repository list is capped at 100 items per page. This API uses one backend
 configured GitHub account; end-user OAuth and per-user token storage are not
 implemented.
+
+The database connection helper is available in `src/config/database.ts` and
+requires `MONGODB_URI`. The server does not connect to MongoDB until database
+backed features are added.
